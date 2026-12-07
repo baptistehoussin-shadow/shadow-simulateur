@@ -423,6 +423,7 @@ var nav = f.querySelector('.sim-qnav'); if (nav) nav.hidden = qDone || i !== qSt
 });
 qs('launcher').hidden = revealed ? true : !qDone;
 qs('results').hidden = revealed ? false : !qDone;
+ROOT.classList.toggle('sim-qdone', !!qDone);
 }
 var autoTimer = null, QGO = [], AUTO_DELAY = [1800, 1200, 1800, 1000, 1200, 900];
 function fullQ(i) {
@@ -451,7 +452,13 @@ nf.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'nearest' });
 var c = nf.querySelector('button, input'); if (c) c.focus({ preventScroll: true });
 } else {
 qDone = true; renderSteps();
+if (ROOT.classList.contains('sim-unlocked')) {
 qs('launcher').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+if (!revealed) qs('calcBtn').click();
+} else {
+var gt = document.getElementById('shadow-access-gate');
+if (gt) gt.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+}
 }
 }
 QGO[i] = go;
@@ -622,6 +629,14 @@ update();
   ROOT.setAttribute('data-sim-gate-init', '1');
   var expectedFormId = '3ac0c720-fbb1-4572-a0c6-717bf4fc5295';
   var unlocked = false;
+  var gateSec = document.getElementById('shadow-access-gate');
+  if (gateSec && !document.getElementById('shadow-access-title')) {
+    var gh = document.createElement('h2'); gh.id = 'shadow-access-title';
+    gh.textContent = 'Dernière étape\u00a0: recevez votre estimation';
+    var gp = document.createElement('p'); gp.className = 'sim-gate-sub';
+    gp.textContent = 'Renseignez vos coordonnées pour afficher votre fourchette d’économies.';
+    gateSec.insertBefore(gp, gateSec.firstChild); gateSec.insertBefore(gh, gateSec.firstChild);
+  }
   function showError(text) {
     var error = document.getElementById('shadow-access-error');
     if (error) { error.textContent = text; error.hidden = false; }
@@ -629,17 +644,17 @@ update();
   function unlock(message) {
     if (unlocked) return;
     var gate = document.getElementById('shadow-access-gate');
-    var ask = document.getElementById('ask');
-    if (!gate || !ask) return;
+    if (!gate) return;
     unlocked = true;
     gate.hidden = true;
     ROOT.classList.add('sim-unlocked');
     var status = document.getElementById('shadow-access-status');
     if (status) status.textContent = message;
-    var title = ask.querySelector('h2');
-    if (title) { title.setAttribute('tabindex', '-1'); title.focus({ preventScroll: true }); }
-    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    ask.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    /* Formulaire envoyé après les 6 questions : le calcul démarre tout seul. */
+    if (ROOT.classList.contains('sim-qdone')) {
+      var calc = document.getElementById('calcBtn');
+      if (calc) calc.click();
+    }
   }
   window.addEventListener('hs-form-event:on-submission:success', function (event) {
     if (!event.detail || event.detail.formId !== expectedFormId) return;
