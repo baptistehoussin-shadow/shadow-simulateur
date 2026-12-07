@@ -18,3 +18,7 @@
 /* Mise en page : une question à la fois, carte centrée. */
 #sim-root .sim-qgrid{grid-template-columns:minmax(0,680px);justify-content:center}
 #sim-root .sim-ask-head{align-items:center}
+/* Questions : bleu nuit du site (charte V2) à la place du vert-bleu. */
+#sim-root #ask{--accent:#0B1033;--accent-strong:#0B1033;--line:#C9CCD8;--soft:rgba(11,16,51,.06);--focus:#0B1033;box-shadow:0 24px 60px -26px rgba(11,16,51,.35)}
+#sim-root #ask .sim-qgrid .sim-field.sim-done{box-shadow:0 8px 22px -14px rgba(11,16,51,.4)}
+#sim-root #ask .sim-chip[aria-pressed="true"]{background:#0B1033;border-color:#0B1033;color:#fff}
