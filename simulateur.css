@@ -145,3 +145,14 @@
 #sim-root .sim-duo2 p{color:#474D66!important}
 #sim-root .sim-pitch .sim-ph{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:24px;line-height:1.2;color:#fff;letter-spacing:0}
 #sim-root .sim-duo2 .sim-mi,#sim-root .sim-duo2 .sim-mi *{color:#7FD3EE!important}
+/* Formulaire d'accès Webflow natif (placé après le bloc des questions) */
+#sim-root>#shadow-access-gate{margin:24px auto;width:calc(100% - 48px);max-width:1112px;box-sizing:border-box}
+#sim-root #shadow-access-gate .w-form{margin:0}
+#sim-root #shadow-access-gate form{display:flex;flex-direction:column;gap:6px}
+#sim-root #shadow-access-gate :is(input,button,label){font-family:"DM Sans",system-ui,sans-serif}
+#sim-root #shadow-access-gate label{display:block;margin-top:10px;font-size:13px;font-weight:600;color:#0B1033}
+#sim-root #shadow-access-gate input:not([type=submit]){width:100%;min-height:46px;margin:0;box-sizing:border-box;background:#FAF9F6;border:1px solid #D5D7E0;color:#0B1033;font-size:15px;padding:12px 14px}
+#sim-root #shadow-access-gate input:not([type=submit]):focus{outline:2px solid #0B1033;outline-offset:1px}
+#sim-root #shadow-access-gate input[type=submit]{align-self:flex-end;min-height:48px;margin-top:18px;padding:0 22px;background:#0B1033;color:#fff;border:0;font-size:15px;font-weight:500;cursor:pointer}
+#sim-root #shadow-access-gate input[type=submit]:disabled{opacity:.6;cursor:wait}
+#sim-root #shadow-access-gate :is(.w-form-done,.w-form-fail){display:none!important}
