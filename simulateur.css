@@ -58,3 +58,71 @@
 #sim-root #shadow-access-gate>h2{font-size:clamp(20px,2.4vw,26px)}
 #sim-root #shadow-access-gate>p.sim-gate-sub{font-size:16px;line-height:1.5;color:#474D66}
 #sim-root #ask .sim-qnav .sim-btn,#sim-root #ask .sim-chip,#sim-root #ask .sim-skip,#sim-root #ask .sim-reset{font-family:inherit}
+
+/* === Alignement V2 : page entière (charte shadow.eco) === */
+#sim-root{--bg:#FFFFFF;--surface:#FFFFFF;--ink:#0B1033;--muted:#474D66;--line:#E4E5EC;--accent:#0B1033;--accent-strong:#0B1033;--on-accent:#FFFFFF;--night:#0B1033;--night-2:#0B1033;--mint:#7FD3EE;--soft:#F4F3EF;--q:#0B1033;font-family:"DM Sans",system-ui,sans-serif;background-image:none;background-color:#fff}
+#sim-root h1,#sim-root h2,#sim-root h3,#sim-root h4{font-family:"DM Sans",system-ui,sans-serif;font-weight:500;letter-spacing:-.02em}
+#sim-root h2{font-size:clamp(30px,4vw,44px);line-height:1.1}
+#sim-root h3{font-family:"Source Serif 4",Georgia,serif;font-weight:400;letter-spacing:0;line-height:1.2}
+#sim-root p,#sim-root li{color:var(--muted)}
+#sim-root a{color:#136A87}
+/* angles droits partout (hors pastilles de chargement) */
+#sim-root *:not(.sim-spin):not(.sim-runsteps li):not(.sim-runsteps li::before){border-radius:0}
+#sim-root .sim-fl i,#sim-root .sim-final li::before{border-radius:0}
+#sim-root :is(.sim-panel,.sim-card,.sim-group,.sim-feat,.sim-duo2>div,.sim-cta-band,.sim-cta-big,.sim-final,.sim-total-box,.sim-mini,.sim-callout,.sim-tip,.sim-shbox,.sim-bar,.sim-runbar,.sim-runbar i,.sim-badge,.sim-flag,.sim-chipsrow em,.sim-mi,.sim-qi,.sim-li,.sim-ci,.sim-btn){border-radius:0}
+/* bandeau d'introduction : fond blanc, comme l'accueil */
+#sim-root .sim-hero{background:#fff;color:#0B1033;padding:48px 0 72px}
+#sim-root .sim-hero h1{color:#0B1033;font-size:clamp(36px,5vw,60px);font-weight:500;letter-spacing:-.025em;line-height:1.05}
+#sim-root .sim-hero p{color:#474D66;font-size:18px;line-height:1.5}
+#sim-root .sim-hl{color:#0B1033;background-image:linear-gradient(transparent 80%,#7FD3EE 80%)}
+#sim-root .sim-hero-visual img{border-radius:0}
+#sim-root .sim-hero-visual .sim-hero-card,#sim-root .sim-hero-card{background:#fff;color:#0B1033;border:1px solid #E4E5EC;box-shadow:0 16px 40px rgba(11,16,51,.08)}
+#sim-root .sim-hero-card *{color:#0B1033}
+#sim-root .sim-hero-card p{color:#474D66}
+/* surfaces */
+#sim-root :is(.sim-panel,.sim-card,.sim-detail-groups .sim-group){background:#fff;border:1px solid #E4E5EC;box-shadow:none}
+#sim-root .sim-card:hover{transform:none;box-shadow:0 16px 40px rgba(11,16,51,.08)}
+#sim-root .sim-ask{border:1px solid #E4E5EC;box-shadow:0 16px 40px rgba(11,16,51,.08)}
+#sim-root .sim-block h2::before{width:32px;height:3px;background:#7FD3EE;border-radius:0}
+#sim-root :is(.sim-qi,.sim-li,.sim-ci){background:#F4F3EF;color:#0B1033}
+#sim-root :is(.sim-callout,.sim-tip,.sim-shbox,.sim-cta-band){background:#F4F3EF;border-left:3px solid #0B1033;box-shadow:none}
+#sim-root .sim-calcnote{background:#F4F3EF;color:#0B1033}
+/* chiffre total */
+#sim-root .sim-total-box{background:#0B1033;color:#fff;border:0}
+#sim-root .sim-total-box *{color:#fff}
+#sim-root .sim-total-label{color:#7FD3EE}
+#sim-root .sim-dc span{color:#7FD3EE}
+/* boutons */
+#sim-root .sim-btn,#sim-root .sim-btn.sim-small,#sim-root .sim-btn.sim-small.sim-pdf{background:#0B1033;color:#fff;font-weight:500;box-shadow:none}
+#sim-root .sim-btn.sim-light,#sim-root .sim-final .sim-btn,#sim-root .sim-pitch .sim-btn{background:#fff;color:#0B1033}
+#sim-root .sim-cta-big{background:#F4F3EF;color:#0B1033;box-shadow:none;border:1px solid #E4E5EC}
+#sim-root .sim-mini.sim-on{background:#fff;color:#0B1033;box-shadow:0 0 0 1px #E4E5EC,0 -14px 34px -14px rgba(11,16,51,.2)}
+#sim-root .sim-mini span,#sim-root .sim-mini.sim-on span{color:#474D66}
+/* sections sombres : bleu nuit uni */
+#sim-root .sim-pitch,#sim-root .sim-final{background:#0B1033;color:#fff}
+#sim-root .sim-pitch::after,#sim-root .sim-final::after{display:none}
+#sim-root :is(.sim-pitch,.sim-final) :is(h2,h3,h4,.sim-stats b,.sim-stats strong){color:#fff}
+#sim-root .sim-pitch :is(p,li,.sim-trust-txt),#sim-root .sim-mod p,#sim-root .sim-feat p{color:rgba(255,255,255,.78)}
+#sim-root .sim-final li{color:rgba(255,255,255,.85)}
+#sim-root .sim-pitch .sim-ph,#sim-root .sim-stats span,#sim-root .sim-hc-label,#sim-root .sim-legend{color:#7FD3EE}
+#sim-root .sim-feat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)}
+#sim-root .sim-duo2>div{background:#F4F3EF}
+#sim-root .sim-duo2 p{color:#474D66}
+#sim-root .sim-duo2 .sim-mi{background:#0B1033;color:#7FD3EE}
+#sim-root :is(.sim-mi,.sim-fl i){background:#7FD3EE;color:#0B1033}
+#sim-root .sim-fl:not(:last-child)::after{border-top:2px dashed rgba(127,211,238,.5)}
+#sim-root .sim-final li::before{background:#7FD3EE}
+#sim-root .sim-badge{background:#7FD3EE;color:#0B1033;font-weight:500}
+#sim-root .sim-chipsrow em{background:rgba(255,255,255,.1);color:#fff;font-weight:500}
+#sim-root .sim-mod h4 small{border:1px solid #7FD3EE;color:#7FD3EE;font-weight:600;text-transform:uppercase;letter-spacing:.07em;font-size:10.5px}
+/* repères colorés : pastilles thématiques du site */
+#sim-root .sim-flag{background:#7FDDA6;color:#0B1033;font-weight:500}
+#sim-root .sim-card.sim-hl{border-color:#0B1033;box-shadow:none}
+#sim-root .sim-bar{background:#E4E5EC}
+#sim-root .sim-bar i{background:#0B1033}
+#sim-root .sim-runbar i{background:#0B1033}
+#sim-root .sim-spin{border-color:#E4E5EC;border-top-color:#0B1033}
+#sim-root :is(.sim-more,.sim-tip,.sim-card .sim-stat,.sim-tip::before,.sim-qnav.sim-pending::after,.sim-pdf-msg,.sim-launcher .sim-lch-prog){color:#0B1033}
+#sim-root .sim-card .sim-res{background:#F4F3EF}
+/* surtitres */
+#sim-root :is(.sim-eyebrow,.sim-kicker){font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#5A607A}

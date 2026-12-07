@@ -1,0 +1,299 @@
+<div class="sim-page" id="sim-root"><div class="sim-hero">
+<svg class="sim-hero-art" viewBox="0 0 500 500" fill="none" aria-hidden="true"><circle cx="330" cy="200" r="190" stroke="rgba(196,232,225,.16)" stroke-width="2"/><circle cx="330" cy="200" r="140" stroke="rgba(196,232,225,.16)" stroke-width="2"/><circle cx="330" cy="200" r="90" fill="rgba(196,232,225,.06)" stroke="rgba(196,232,225,.16)" stroke-width="2"/><circle cx="120" cy="380" r="6" fill="rgba(196,232,225,.4)"/><circle cx="460" cy="70" r="4" fill="rgba(196,232,225,.4)"/><circle cx="210" cy="60" r="3" fill="rgba(196,232,225,.4)"/></svg>
+<div class="sim-wrap sim-hero-grid">
+<div class="sim-hero-left">
+<span class="sim-brand"><img src="https://145270674.fs1.hubspotusercontent-eu1.net/hubfs/145270674/shadow-logo.png" alt="Shadow"></span>
+<h1>Combien votre établissement peut-il <span class="sim-hl">économiser</span> ?</h1>
+<p class="sim-lead">Répondez à 6 questions pour identifier les actions prioritaires à mettre en place.</p>
+<div class="sim-hero-card">
+<div class="sim-hc-label">Où se trouvent vos économies</div>
+<div class="sim-hc-title">3 familles de leviers à actionner</div>
+<div class="sim-hc-list">
+<div class="sim-hc-item"><i style="background:#5FB3A5"></i><div><b>Quick-wins</b><span>Sans ou presque sans investissement, en moins d’un an</span></div></div>
+<div class="sim-hc-item"><i style="background:#E6F5F2"></i><div><b>Investissements</b><span>GTB, LED, détecteurs, finançables par l’intracting</span></div></div>
+<div class="sim-hc-item"><i style="background:#2E8C80"></i><div><b>Leviers propres à votre activité</b><span>Bloc, informatique, énergie, flotte… à chiffrer sur vos données</span></div></div>
+</div>
+</div>
+</div>
+<div class="sim-hero-visual"><img class="sim-hero-photo" src="https://145270674.fs1.hubspotusercontent-eu1.net/hubfs/145270674/simulateur-hero-bloc.png" width="720" height="1123" alt="Chirurgienne en tenue au bloc opératoire"></div>
+</div>
+<svg class="sim-hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V38C200 8 420 6 720 34S1240 62 1440 24V70Z"/></svg>
+</div>
+<div>
+<div class="sim-wrap sim-calc-wrap">
+<div class="sim-calc">
+
+<section class="sim-panel" id="shadow-access-gate" aria-label="Formulaire d’accès au simulateur">
+<div class="hs-form-frame" data-region="eu1" data-form-id="3ac0c720-fbb1-4572-a0c6-717bf4fc5295" data-portal-id="145270674"></div>
+<p id="shadow-access-error" role="alert" hidden></p>
+<noscript>Activez JavaScript pour remplir le formulaire et utiliser le simulateur.</noscript>
+</section>
+<p class="sim-sr" id="shadow-access-status" role="status" aria-live="polite"></p>
+
+<aside class="sim-panel sim-ask" id="ask" aria-label="Vos 6 questions">
+<div class="sim-ask-head">
+<h2>Répondez à 6 questions pour identifier les actions prioritaires à mettre en place</h2>
+<div class="sim-ask-prog" aria-live="polite">
+<p class="sim-progress-txt" id="prog"></p>
+<div class="sim-segs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+</div>
+<div class="sim-qgrid">
+<div class="sim-field sim-q" id="q1">
+<span class="sim-lbl" id="l1"><i class="sim-qi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V7l8-4 8 4v14M9 21v-5h6v5M9 10h.01M15 10h.01M9 13h.01M15 13h.01"/></svg></i>Votre établissement</span>
+<div class="sim-chips" role="group" aria-labelledby="l1" data-single="type">
+<button type="button" class="sim-chip" data-v="mco_bloc" aria-pressed="false">MCO avec bloc</button>
+<button type="button" class="sim-chip" data-v="mco" aria-pressed="false">MCO sans bloc</button>
+<button type="button" class="sim-chip" data-v="smr" aria-pressed="false">SMR</button>
+<button type="button" class="sim-chip" data-v="psy" aria-pressed="false">Psychiatrie</button>
+<button type="button" class="sim-chip" data-v="autre" aria-pressed="false">Autre</button>
+</div>
+<div class="sim-numrow" style="margin-top:14px">
+<input type="number" id="bedsNum" min="10" max="3000" step="10" value="400" aria-label="Nombre de lits d’hospitalisation complète">
+<input type="range" id="beds" min="20" max="1500" step="10" value="400" aria-label="Nombre de lits">
+</div>
+<p class="sim-hint">Lits d’hospitalisation complète</p>
+<div class="sim-numrow" style="margin-top:12px">
+<input type="number" id="sitesNum" min="1" max="500" step="1" value="1" aria-label="Nombre de sites">
+<span class="sim-hint" style="margin:0">Nombre de sites (bâtiments, implantations)</span>
+</div>
+<p class="sim-tip" id="tipType"></p>
+</div>
+<div class="sim-field sim-q" id="q2">
+<label for="bill"><i class="sim-qi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 4 14 11 14 10 22 20 9 13 9 13 2"/></svg></i>Factures annuelles d’énergie</label>
+<input class="sim-plain-input" type="number" id="bill" min="0" step="10000" placeholder="Ex. 2 000 000" inputmode="numeric">
+<p class="sim-hint">Électricité, gaz, chaleur, en € par an</p>
+<div class="sim-chips" style="margin-top:10px"><button type="button" class="sim-chip" id="billUnk" aria-pressed="false">Je ne sais pas</button></div>
+<p class="sim-tip" id="tipBill"></p>
+</div>
+<div class="sim-field sim-q" id="q3">
+<span class="sim-lbl" id="l3"><i class="sim-qi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9"/></svg></i>Actions déjà réalisées</span>
+<div class="sim-chips" role="group" aria-labelledby="l3" id="actions">
+<button type="button" class="sim-chip" data-v="led" aria-pressed="false">LED</button>
+<button type="button" class="sim-chip" data-v="gtb" aria-pressed="false">GTB</button>
+<button type="button" class="sim-chip" data-v="n2o" aria-pressed="false">Réseau N₂O arrêté</button>
+<button type="button" class="sim-chip" data-v="audit" aria-pressed="false">Audit énergétique</button>
+<button type="button" class="sim-chip" data-v="cpe" aria-pressed="false">Prestataire énergie (CPE)</button>
+<button type="button" class="sim-chip" data-v="eauTele" aria-pressed="false">Télérelève eau</button>
+<button type="button" class="sim-chip" data-v="factu" aria-pressed="false">Contrôle des factures</button>
+<button type="button" class="sim-chip" data-v="none" aria-pressed="false">Aucune pour l’instant</button>
+</div>
+<p class="sim-tip" id="tipActs"></p>
+</div>
+<div class="sim-field sim-q" id="q4">
+<span class="sim-lbl" id="l4"><i class="sim-qi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></i>Tonnage annuel de DASRI</span>
+<div class="sim-two">
+<input class="sim-plain-input" type="number" id="dasriT" min="0" step="1" placeholder="Tonnes par an" inputmode="decimal" aria-label="Tonnes de DASRI par an">
+<input class="sim-plain-input" type="number" id="dasriP" min="0" step="10" placeholder="Prix €/t (facultatif)" inputmode="numeric" aria-label="Prix du prestataire en euros par tonne">
+</div>
+<div class="sim-chips" style="margin-top:10px"><button type="button" class="sim-chip" id="dasriUnk" aria-pressed="false">Je ne sais pas</button></div>
+<p class="sim-tip" id="tipDasri"></p>
+</div>
+<div class="sim-field sim-q" id="q5">
+<label for="meals"><i class="sim-qi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8a2 2 0 002 2v8M11 3v6a2 2 0 01-2 2M17 3c-2 2-3 5-3 8h3v10"/></svg></i>Repas servis par jour</label>
+<input class="sim-plain-input" type="number" id="meals" min="0" step="50" placeholder="Patients et personnels" inputmode="numeric">
+<div class="sim-chips" style="margin-top:10px"><button type="button" class="sim-chip" id="mealsUnk" aria-pressed="false">Je ne sais pas</button></div>
+<p class="sim-tip" id="tipMeals"></p>
+</div>
+<div class="sim-field sim-q" id="q6">
+<span class="sim-lbl" id="l6"><i class="sim-qi"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h6M9 16h6"/></svg></i>Contrats d’énergie en cours</span>
+<div class="sim-chips" role="group" aria-labelledby="l6" data-single="contrat">
+<button type="button" class="sim-chip" data-v="lt1" aria-pressed="false">Échéance dans moins d’un an</button>
+<button type="button" class="sim-chip" data-v="y13" aria-pressed="false">Dans 1 à 3 ans</button>
+<button type="button" class="sim-chip" data-v="gt3" aria-pressed="false">Dans plus de 3 ans</button>
+<button type="button" class="sim-chip" data-v="unk" aria-pressed="false">Je ne sais pas</button>
+</div>
+<p class="sim-tip" id="tipContrat"></p>
+</div>
+</div>
+<div class="sim-ask-foot">
+<button class="sim-reset" type="button" id="reset">Réinitialiser</button>
+</div>
+</aside>
+
+<section class="sim-panel sim-results" id="results" aria-label="Résultats">
+<div class="sim-launcher" id="launcher">
+<div id="lchIdle">
+<h2>Votre estimation sera prête en quelques secondes</h2>
+<p>Répondez aux questions ci-dessus, puis lancez le calcul. Vous pourrez affiner vos réponses à tout moment.</p>
+<p class="sim-lch-prog" id="lchProg"></p>
+<button type="button" class="sim-btn sim-big" id="calcBtn">Calculer mon estimation</button>
+</div>
+<div id="lchRun" hidden aria-live="polite">
+<div class="sim-spin" aria-hidden="true"></div>
+<h2 id="runTitle">Analyse de votre profil…</h2>
+<div class="sim-runbar" aria-hidden="true"><i id="runFill"></i></div>
+<ul class="sim-runsteps" id="runSteps">
+<li>Analyse de votre profil d’établissement</li>
+<li>Calcul des gains levier par levier</li>
+<li>Construction de votre fourchette d’économies</li>
+</ul>
+</div>
+</div>
+<div id="rbody" hidden>
+<h2>Vos économies annuelles estimées</h2>
+<div class="sim-total-box" style="margin-top:18px"><div class="sim-tb-left">
+<div class="sim-total-label">Fourchette de gain annuel estimée</div>
+<div class="sim-total-num" id="totalNum" aria-hidden="true">0 €</div>
+<p class="sim-sr" id="totalSr" role="status" aria-live="polite"></p>
+<p class="sim-total-sub" id="totalSub"></p>
+<div class="sim-stack" aria-hidden="true"><i id="sQ" style="background:#5FB3A5"></i><i id="sS" style="background:#E6F5F2"></i><i id="sX" style="background:#2E8C80"></i></div>
+<div class="sim-legend">
+<span><em style="background:#5FB3A5"></em>Quick-wins <b id="lgQ"></b></span>
+<span><em style="background:#E6F5F2"></em>Investissements <b id="lgS"></b></span>
+<span id="lgXwrap" hidden><em style="background:#2E8C80"></em>Leviers spécifiques <b id="lgX"></b></span>
+</div></div>
+<div class="sim-donut" aria-hidden="true">
+<svg viewBox="0 0 120 120" width="150" height="150">
+<circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="14"/>
+<g transform="rotate(-90 60 60)" fill="none" stroke-width="14">
+<circle id="dQ" cx="60" cy="60" r="44" stroke="#5FB3A5" stroke-dasharray="0 276.46"/>
+<circle id="dS" cx="60" cy="60" r="44" stroke="#E6F5F2" stroke-dasharray="0 276.46"/>
+<circle id="dX" cx="60" cy="60" r="44" stroke="#2E8C80" stroke-dasharray="0 276.46"/>
+</g>
+</svg>
+<div class="sim-dc"><b id="dPct">0 %</b><span>en quick-wins</span></div>
+</div>
+</div>
+<div class="sim-callout sim-alert" id="contratAlert" hidden></div>
+<p class="sim-fineprint">Estimations indicatives. Base de référence : 4 000 à 6 000 € d’énergie et d’eau par lit et par an (<a href="https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2024%20-%20La%20part%20des%20%C3%A9tablissements%20de%20sant%C3%A9%20dans%20la%20consommation%20de%20soins.pdf" target="_blank" rel="noopener noreferrer">DREES, 2024</a>) ; consommations par lit selon le type d’établissement : <a href="https://energieplus-lesite.be/donnees/consommations2/consommation-d-energie-par-batiment/consommation-d-electricite-et-de-combustible-dans-la-sante/" target="_blank" rel="noopener noreferrer">Énergie+ / ICEDD</a>.</p>
+</section>
+</div>
+</div>
+<div class="sim-wrap">
+
+<section class="sim-block" id="detail" hidden>
+<h2>Le détail, levier par levier</h2>
+<p class="sim-intro">Décochez ce qui est déjà fait chez vous.</p>
+<div class="sim-detail-groups">
+<div class="sim-group" id="g1">
+<div class="sim-group-head"><h3>Étape 1 : les quick-wins</h3><span class="sim-sub" id="sub1"></span></div>
+<p class="sim-group-note">Moins d’un an, investissement faible ou nul</p>
+<div id="list1"></div>
+</div>
+<div class="sim-group" id="g2">
+<div class="sim-group-head"><h3>Étape 2 : les investissements structurels</h3><span class="sim-sub" id="sub2"></span></div>
+<div id="list2"></div>
+<div class="sim-callout"><b>Intracting</b> (<a href="https://www.banquedesterritoires.fr/dispositif-intracting-mutualise-lechelle-de-10-hopitaux-uniha" target="_blank" rel="noopener noreferrer">Banque des Territoires, via UniHA</a>) : les économies remboursent les travaux.</div>
+</div>
+</div>
+<div class="sim-cta-band">
+<div>
+<h3>Évitez de financer ce qui est déjà fait</h3>
+<p>Shadow vérifie avec vous ce qui reste vraiment à gagner chez vous et dans quel ordre agir, pour concentrer le budget sur les leviers les plus rentables.</p>
+</div>
+<a class="sim-btn" data-cta href="#contact">Prendre contact avec un expert</a>
+</div>
+</section>
+<section class="sim-block" id="etape3" hidden>
+<h2>Étape 3 : les leviers propres à votre activité</h2>
+<p class="sim-intro">Indépendants du nombre de lits. Indiquez vos données pour préciser votre simulation.</p>
+<div class="sim-cards" id="cards3"></div>
+</section>
+<section class="sim-block" id="ctaAfter" hidden>
+<div class="sim-cta-big">
+<div>
+<h3>Prenez contact avec un expert Shadow pour mettre en place vos actions</h3>
+<p>Ces montants reposent sur des moyennes. En 30 minutes d’échange, nous pouvons vous orienter vers un résultat plus précis et un plan d’action pour vous permettre de faire des économies.</p>
+</div>
+<a class="sim-btn sim-big" data-cta href="#contact">Prendre contact avec un expert</a>
+</div>
+</section>
+
+</div>
+<section class="sim-pitch" id="shadow">
+<svg class="sim-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60V28C240 2 480 4 720 26S1200 56 1440 18V60Z"/></svg>
+<div class="sim-wrap">
+<div class="sim-pitch-top"><div class="sim-pitch-left">
+<span class="sim-brand sim-brand-in"><img src="https://145270674.fs1.hubspotusercontent-eu1.net/hubfs/145270674/shadow-logo.png" alt="Shadow"></span>
+<h2>Shadow, l’ERP environnemental dédié aux établissements de santé</h2>
+<p class="sim-lede">Une seule plateforme pour piloter le carbone, l’énergie et les déchets, et transformer vos obligations réglementaires en leviers de performance.</p>
+</div>
+<div class="sim-pitch-right"><img src="https://145270674.fs1.hubspotusercontent-eu1.net/hubfs/145270674/simulateur-plateforme.png" width="872" height="780" alt="Tableau de bord de la plateforme Shadow affiché sur un ordinateur portable"></div>
+</div>
+<div class="sim-stats">
+<div><b>300+</b><span>établissements de santé accompagnés</span></div>
+<div><b>16 000</b><span>convertisseurs carbone pour les médicaments</span></div>
+<div><b>100 %</b><span>dédié aux établissements sanitaires et médico-sociaux</span></div>
+</div>
+<h3 class="sim-ph">De la mesure aux résultats</h3>
+<div class="sim-flow">
+<div class="sim-fl"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 12 7 12 10 4 14 20 17 12 21 12"/></svg></i><b>Mesurer</b><span>Émissions, consommations et flux environnementaux.</span></div>
+<div class="sim-fl"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i><b>Comprendre</b><span>Analyses et benchmarks entre établissements comparables.</span></div>
+<div class="sim-fl"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v7M12 10L6 15M12 10l6 5M6 15v6M18 15v6"/></svg></i><b>Décider</b><span>Actions choisies selon leurs impacts, coûts et bénéfices attendus.</span></div>
+<div class="sim-fl"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg></i><b>Agir</b><span>Actions confiées aux services et suivies dans le temps.</span></div>
+<div class="sim-fl"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 14l2 2 4-4"/></svg></i><b>Démontrer</b><span>Résultats obtenus et données prêtes pour les démarches réglementaires.</span></div>
+</div>
+<h3 class="sim-ph">Trois modules, une même démarche</h3>
+<div class="sim-mods">
+<div class="sim-mod">
+<span class="sim-mi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-5 6-8 10-10"/></svg></span>
+<h4>Carbone</h4>
+<p>Centralisez vos données, calculez vos émissions, construisez votre trajectoire et suivez vos actions de décarbonation entre deux bilans.</p>
+<div class="sim-chipsrow"><em>BEGES</em><em>Projet d’établissement</em><em>Certification HAS</em></div>
+</div>
+<div class="sim-mod">
+<span class="sim-mi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 4 14 11 14 10 22 20 9 13 9 13 2"/></svg></span>
+<h4>Énergie</h4>
+<p>Centralisez consommations, contrats et factures de tous vos bâtiments. Détectez les surfacturations et les dérives de consommation, repérez les puissances souscrites inadaptées, mesurez les économies après travaux.</p>
+<div class="sim-chipsrow"><em>Décret tertiaire</em><em>OPERAT</em></div>
+</div>
+<div class="sim-mod">
+<span class="sim-mi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6"/></svg></span>
+<h4>Déchets <small>En cours de développement</small></h4>
+<p>Vise à centraliser les données de vos prestataires, simplifier le registre chronologique et suivre volumes, coûts et actions de réduction par filière. Sortie prévue avant la fin de l’année 2026.</p>
+<div class="sim-chipsrow"><em>Registre chronologique</em><em>Tri à la source</em><em>DASRI</em></div>
+</div>
+</div>
+<h3 class="sim-ph">Deux bénéfices pour votre établissement</h3>
+<div class="sim-duo2">
+<div><span class="sim-mi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><div><h4>Répondre aux exigences réglementaires</h4><p>Shadow structure vos données, vos trajectoires et vos plans d’action pour préparer BEGES, projet d’établissement, certification HAS, décret tertiaire et déclarations OPERAT.</p></div></div>
+<div><span class="sim-mi"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 6.5A7 7 0 1017 17.5"/><path d="M4 10h9M4 14h9"/></svg></span><div><h4>Améliorer la performance économique</h4><p>Consommations énergétiques, anomalies de facturation, contrats, achats, déchets, temps passé en reporting : Shadow aide à repérer les leviers de réduction des dépenses.</p></div></div>
+</div>
+<h3 class="sim-ph">Ce qui distingue Shadow</h3>
+<div class="sim-feat">
+<span class="sim-mi sim-big"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-45 12 12)"><rect x="2" y="7.5" width="20" height="9" rx="4.5"/><line x1="12" y1="7.5" x2="12" y2="16.5"/></g></svg></span>
+<div>
+<span class="sim-badge">Partenariat exclusif</span>
+<h4>Le suivi des médicaments, avec Ecovamed</h4>
+<p>Estimer l’empreinte carbone des médicaments à partir de l’enveloppe globale des dépenses masque les vrais contributeurs et manque de détail pour passer à l’action. Grâce à son partenariat exclusif avec Ecovamed, Shadow suit les médicaments avec 16 000 convertisseurs carbone. Vous identifiez les références les plus contributrices et, lorsque les consommations sont rattachées aux services, vous suivez leur impact service par service. La pharmacie et les équipes soignantes disposent d’une donnée exploitable pour identifier les priorités, étudier les alternatives et suivre dans le détail l’évolution des émissions année après année, dans le respect de la qualité et de la sécurité des soins.</p>
+</div>
+</div>
+<div class="sim-dist2">
+<div><span class="sim-mi sim-sm"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/></svg></span><b>Spécialisé santé</b><span>Méthodologie, indicateurs et benchmarks entre établissements comparables, pensés pour la réalité hospitalière.</span></div>
+<div><span class="sim-mi sim-sm"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><b>Du bilan à l’action</b><span>Des actions affectées aux services, suivies et documentées, de la stratégie jusqu’au terrain.</span></div>
+<div><span class="sim-mi sim-sm"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 3 3 8 12 13 21 8"/><polyline points="3 13 12 18 21 13"/></svg></span><b>Une plateforme intégrée</b><span>Carbone, énergie et déchets reliés dans une même démarche.</span></div>
+</div>
+<div class="sim-trust">
+<h3 class="sim-ph">Ils nous font confiance</h3>
+<div class="sim-trust-row">
+<p class="sim-trust-txt">Des CHU, des centres hospitaliers, des établissements de santé mentale et des cliniques pilotent leur démarche environnementale avec Shadow.</p>
+<div class="sim-logos2"><img loading="lazy" src="https://145270674.fs1.hubspotusercontent-eu1.net/hubfs/145270674/simulateur-clients.png" width="938" height="338" alt="Plus de 300 établissements de santé accompagnés, dont le CHU Rouen Normandie, le Centre Hospitalier de Valenciennes, l’EPSM, Saint-Gatien, la Clinique Saint-Exupéry, AUB Santé et la Clinique Pasteur"></div>
+</div>
+</div>
+<a class="sim-btn sim-light" data-cta href="#contact">Prendre contact avec un expert</a>
+</div>
+</section>
+<div class="sim-wrap">
+<section class="sim-final" id="contact">
+<div class="sim-final-grid"><div class="sim-final-left">
+<span class="sim-brand sim-brand-in"><img src="https://145270674.fs1.hubspotusercontent-eu1.net/hubfs/145270674/shadow-logo.png" alt="Shadow"></span>
+<h2>Pourquoi échanger 30 minutes avec Shadow ?</h2>
+<p class="sim-sub">Parce qu’une estimation sur ratios n’est pas votre chiffre réel.</p>
+<ol>
+<li><b>Votre gisement sur vos données.</b> Nous remplaçons les moyennes par vos factures et votre profil : vous savez ce que vous pouvez vraiment gagner.</li>
+<li><b>Vos 3 leviers prioritaires.</b> Nous repérons ce qui est déjà acquis chez vous et par où commencer.</li>
+<li><b>Des exemples proches du vôtre.</b> Retours d’expérience d’établissements de même région, de même type et de même taille.</li>
+<li><b>Un outil de pilotage.</b> Un aperçu de la façon dont Shadow mesure et suit l’empreinte carbone et les économies, établissement par établissement.</li>
+</ol>
+<a class="sim-btn" data-cta href="#contact">Prendre contact avec un expert</a>
+</div>
+<div class="sim-final-photo"><img loading="lazy" src="https://145270674.fs1.hubspotusercontent-eu1.net/hubfs/145270674/simulateur-equipe.png" width="680" height="907" alt="Un homme et une femme souriants, côte à côte devant une façade"></div></div>
+</section>
+<div class="sim-foot">
+<span class="sim-brand"><img src="https://145270674.fs1.hubspotusercontent-eu1.net/hubfs/145270674/shadow-logo.png" alt="Shadow"></span>
+<p>L’ERP environnemental dédié aux établissements de santé.</p>
+</div>
+</div>
+</div>
+<div class="sim-mini" id="mini"><span>Fourchette estimée</span><b id="miniNum">0 €</b><div class="sim-mini-actions"><button type="button" class="sim-btn sim-small sim-pdf" id="pdfBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"/></svg><span class="sim-lbl2">Télécharger le rapport (PDF)</span></button><a class="sim-btn sim-small sim-contact" data-cta href="#contact">Prendre contact avec un expert</a><button type="button" class="sim-mini-edit" id="editAns">Modifier mes réponses</button></div><span class="sim-pdf-msg" id="pdfMsg" role="status" aria-live="polite"></span></div></div>
