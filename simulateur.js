@@ -626,8 +626,8 @@ update();
     var error = document.getElementById('shadow-access-error');
     if (error) { error.textContent = text; error.hidden = false; }
   }
-  window.addEventListener('hs-form-event:on-submission:success', function (event) {
-    if (unlocked || !event.detail || event.detail.formId !== expectedFormId) return;
+  function unlock(message) {
+    if (unlocked) return;
     var gate = document.getElementById('shadow-access-gate');
     var ask = document.getElementById('ask');
     if (!gate || !ask) return;
@@ -635,12 +635,20 @@ update();
     gate.hidden = true;
     ROOT.classList.add('sim-unlocked');
     var status = document.getElementById('shadow-access-status');
-    if (status) status.textContent = 'Formulaire envoyé. Vous pouvez maintenant utiliser le simulateur.';
+    if (status) status.textContent = message;
     var title = ask.querySelector('h2');
     if (title) { title.setAttribute('tabindex', '-1'); title.focus({ preventScroll: true }); }
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     ask.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+  }
+  window.addEventListener('hs-form-event:on-submission:success', function (event) {
+    if (!event.detail || event.detail.formId !== expectedFormId) return;
+    unlock('Formulaire envoyé. Vous pouvez maintenant utiliser le simulateur.');
   });
+  /* Accès de test : uniquement sur les domaines webflow.io (jamais sur le site en production), avec ?sim-test=1 dans l'adresse. */
+  if (/\.webflow\.io$/.test(location.hostname) && /[?&]sim-test=1(&|$)/.test(location.search)) {
+    unlock('Mode test : formulaire ignoré.');
+  }
   window.addEventListener('hs-form-event:on-submission:failed', function (event) {
     if (!event.detail || event.detail.formId !== expectedFormId) return;
     showError('Le formulaire n’a pas pu être envoyé. Vérifiez les informations et réessayez.');
