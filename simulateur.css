@@ -67,7 +67,8 @@
 #sim-root p,#sim-root li{color:var(--muted)}
 #sim-root a{color:#136A87}
 /* angles droits partout (hors pastilles de chargement) */
-#sim-root *:not(.sim-spin):not(.sim-runsteps li):not(.sim-runsteps li::before){border-radius:0}
+#sim-root *,#sim-root *::before,#sim-root *::after{border-radius:0!important}
+#sim-root .sim-spin,#sim-root .sim-runsteps li::before{border-radius:50%!important}
 #sim-root .sim-fl i,#sim-root .sim-final li::before{border-radius:0}
 #sim-root :is(.sim-panel,.sim-card,.sim-group,.sim-feat,.sim-duo2>div,.sim-cta-band,.sim-cta-big,.sim-final,.sim-total-box,.sim-mini,.sim-callout,.sim-tip,.sim-shbox,.sim-bar,.sim-runbar,.sim-runbar i,.sim-badge,.sim-flag,.sim-chipsrow em,.sim-mi,.sim-qi,.sim-li,.sim-ci,.sim-btn){border-radius:0}
 /* bandeau d'introduction : fond blanc, comme l'accueil */
@@ -126,3 +127,21 @@
 #sim-root .sim-card .sim-res{background:#F4F3EF}
 /* surtitres */
 #sim-root :is(.sim-eyebrow,.sim-kicker){font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:#5A607A}
+/* Bandeau : lisibilité sur fond blanc */
+#sim-root .sim-hero p.sim-lead{color:#474D66;font-size:18px;line-height:1.5}
+#sim-root .sim-hero .sim-hc-label{color:#5A607A;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.12em}
+#sim-root .sim-hero .sim-hc-title{color:#0B1033;font-weight:500}
+#sim-root .sim-hero .sim-hc-item b{color:#0B1033;font-weight:600}
+#sim-root .sim-hero .sim-hc-item span{color:#474D66}
+#sim-root .sim-hero .sim-hc-item i{border-radius:0}
+#sim-root .sim-hero .sim-hc-item:nth-child(1) i{background:#7FD3EE!important}
+#sim-root .sim-hero .sim-hc-item:nth-child(2) i{background:#7FDDA6!important}
+#sim-root .sim-hero .sim-hc-item:nth-child(3) i{background:#FFB866!important}
+#sim-root .sim-hero-wave{display:none}
+#sim-root .sim-hero-photo{border-radius:0;box-shadow:none}
+#sim-root .sim-hero{border-bottom:1px solid #E4E5EC}
+/* Blocs clairs dans la section sombre, titres de partie */
+#sim-root .sim-duo2 *{color:#0B1033!important}
+#sim-root .sim-duo2 p{color:#474D66!important}
+#sim-root .sim-pitch .sim-ph{font-family:"Source Serif 4",Georgia,serif;font-weight:400;font-size:24px;line-height:1.2;color:#fff;letter-spacing:0}
+#sim-root .sim-duo2 .sim-mi,#sim-root .sim-duo2 .sim-mi *{color:#7FD3EE!important}
