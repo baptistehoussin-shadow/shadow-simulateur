@@ -33,3 +33,28 @@
 #sim-root .sim-calc{align-items:stretch}
 #sim-root .sim-calc>#ask,#sim-root .sim-calc>#shadow-access-gate{width:100%;max-width:none;margin:0;box-sizing:border-box}
 #sim-root #shadow-access-gate{--accent:#0B1033;--accent-strong:#0B1033;--line:#C9CCD8;--focus:#0B1033}
+/* Questions et formulaire : style des pages « V2 » du site (relevé sur shadow.eco/contact, 7 déc. 2026) :
+   angles droits, carte blanche à bordure fine et ombre douce, champs crème, boutons bleu nuit. */
+#sim-root #ask,#sim-root #shadow-access-gate{background:#fff;border:1px solid #E4E5EC;border-radius:0;box-shadow:0 16px 40px rgba(11,16,51,.08);padding:clamp(20px,3vw,28px)}
+#sim-root #ask .sim-ask-head h2,#sim-root #shadow-access-gate>h2{font-weight:500;letter-spacing:-.02em;color:#0B1033;line-height:1.15}
+#sim-root #ask .sim-ask-head h2{font-size:clamp(22px,2.6vw,28px)}
+#sim-root #ask .sim-ask-prog .sim-progress-txt{font-size:14px;font-weight:600}
+#sim-root #ask .sim-segs i{height:6px;border-radius:0;background:#E4E5EC}
+#sim-root #ask .sim-segs i.sim-on{background:#0B1033}
+#sim-root #ask .sim-qgrid .sim-field{background:#fff;border:1px solid #E4E5EC;border-radius:0;padding:24px;box-shadow:none}
+#sim-root #ask .sim-qgrid .sim-field.sim-done{border-color:#0B1033;box-shadow:none}
+#sim-root #ask .sim-qgrid .sim-field>.sim-lbl,#sim-root #ask .sim-qgrid .sim-field>label{font-size:17px;font-weight:500;letter-spacing:-.01em;margin-bottom:12px}
+#sim-root #ask .sim-qi{border-radius:0;background:rgba(11,16,51,.06);color:#0B1033}
+#sim-root #ask .sim-plain-input,#sim-root #ask .sim-numrow input[type=number]{background:#FAF9F6;border:1px solid #D5D7E0;border-radius:0;padding:12px 14px;font-size:15px;font-weight:400;color:#0B1033;line-height:1.4}
+#sim-root #ask .sim-numrow input[type=number]{width:110px}
+#sim-root #ask .sim-plain-input:focus,#sim-root #ask .sim-numrow input[type=number]:focus{outline:2px solid #0B1033;outline-offset:1px;border-color:#0B1033}
+#sim-root #ask .sim-chip{border-radius:0;border:1px solid #D5D7E0;background:#fff;font-size:14px;font-weight:500;padding:10px 14px;min-height:40px;color:#0B1033}
+#sim-root #ask .sim-chip:hover{border-color:#0B1033}
+#sim-root #ask .sim-chip[aria-pressed="true"]{background:#0B1033;border-color:#0B1033;color:#fff}
+#sim-root #ask .sim-hint{font-size:13px;color:#474D66}
+#sim-root #ask .sim-qnav .sim-btn,#sim-root #ask .sim-qnav .sim-btn.sim-small{border-radius:0;background:#0B1033;color:#fff;font-size:15px;font-weight:500;min-height:48px;padding:0 22px;box-shadow:none}
+#sim-root #ask .sim-qnav .sim-btn:disabled{opacity:.4;cursor:not-allowed}
+#sim-root #ask .sim-skip,#sim-root #ask .sim-reset{font-size:14px;color:#474D66}
+#sim-root #shadow-access-gate>h2{font-size:clamp(20px,2.4vw,26px)}
+#sim-root #shadow-access-gate>p.sim-gate-sub{font-size:16px;line-height:1.5;color:#474D66}
+#sim-root #ask .sim-qnav .sim-btn,#sim-root #ask .sim-chip,#sim-root #ask .sim-skip,#sim-root #ask .sim-reset{font-family:inherit}
