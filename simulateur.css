@@ -14,3 +14,7 @@
 
 /* Accès au simulateur après soumission réussie du formulaire. */
 #sim-root:not(.sim-unlocked) #ask,#sim-root:not(.sim-unlocked) #results,#sim-root:not(.sim-unlocked) #detail,#sim-root:not(.sim-unlocked) #etape3,#sim-root:not(.sim-unlocked) #ctaAfter,#sim-root:not(.sim-unlocked) #mini{display:none !important}
+
+/* Mise en page : une question à la fois, carte centrée. */
+#sim-root .sim-qgrid{grid-template-columns:minmax(0,680px);justify-content:center}
+#sim-root .sim-ask-head{align-items:center}
