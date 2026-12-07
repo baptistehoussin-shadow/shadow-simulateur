@@ -1,7 +1,8 @@
 
 (function () {
 var ROOT = document.getElementById('sim-root');
-if (!ROOT) { return; }
+if (!ROOT || ROOT.getAttribute('data-sim-init')) { return; }
+ROOT.setAttribute('data-sim-init', '1');
 var BOOKING_URL = "https://meetings-eu1.hubspot.com/rdvshadow/rdv-shadow";
 var nf = new Intl.NumberFormat('fr-FR');
 function nice(n) { return n >= 100000 ? Math.round(n / 1000) * 1000 : n >= 10000 ? Math.round(n / 100) * 100 : Math.round(n / 10) * 10; }
@@ -617,7 +618,8 @@ update();
 /* Accès au simulateur après envoi réussi du formulaire HubSpot (interface seulement, pas un contrôle d'accès sécurisé). */
 (function () {
   var ROOT = document.getElementById('sim-root');
-  if (!ROOT) { return; }
+  if (!ROOT || ROOT.getAttribute('data-sim-gate-init')) { return; }
+  ROOT.setAttribute('data-sim-gate-init', '1');
   var expectedFormId = '3ac0c720-fbb1-4572-a0c6-717bf4fc5295';
   var unlocked = false;
   function showError(text) {
